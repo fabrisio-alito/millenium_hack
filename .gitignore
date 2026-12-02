@@ -1,0 +1,11 @@
+# Datos confidenciales (Ley 29733) y token: NUNCA al repositorio
+data/
+outputs/
+.env
+*.xlsx
+*.pkl
+*.zip
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
+.venv/
